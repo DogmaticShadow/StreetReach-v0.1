@@ -1,0 +1,22 @@
+import type { Config } from "tailwindcss";
+
+const config: Config = {
+  content: [
+    "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
+    "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        yellow: "#fff500",
+        navy: "#000b3d", 
+        lime: "#9eff1f",
+        purple: "#6b1fad",
+        lightgray: "#d9d9d9"
+      },
+    },
+  },
+  plugins: [],
+};
+export default config;
